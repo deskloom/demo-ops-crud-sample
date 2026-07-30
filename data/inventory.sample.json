@@ -1,0 +1,8 @@
+{
+  "items": {
+    "SKU-001": { "code": "SKU-001", "name": "ノートPC 14インチ", "quantity": 12, "unitPrice": 68000, "updatedAt": "2026-07-01T00:00:00.000Z" },
+    "SKU-002": { "code": "SKU-002", "name": "ワイヤレスマウス", "quantity": 40, "unitPrice": 1800, "updatedAt": "2026-07-01T00:00:00.000Z" },
+    "SKU-003": { "code": "SKU-003", "name": "USB-Cハブ", "quantity": 25, "unitPrice": 3200, "updatedAt": "2026-07-01T00:00:00.000Z" }
+  },
+  "movements": []
+}

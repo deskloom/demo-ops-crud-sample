@@ -1,0 +1,14 @@
+{
+  "name": "demo-ops-crud-sample",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小規模業務システムのCRUD＋CSV入出力サンプル（在庫管理・デモ・架空データ）",
+  "main": "src/runDemo.js",
+  "scripts": {
+    "start": "node src/runDemo.js",
+    "cli": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
